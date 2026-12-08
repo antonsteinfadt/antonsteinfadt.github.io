@@ -20,23 +20,111 @@ article > p.article-date, article > p.article-back { text-align: center; }
 </style>
 <article>
 <h1>Gehen uns die interessanten Resultate aus?</h1>
-<p class="article-date"><time datetime="2026-11-03">3. November 2026</time></p><p><u>Drei Gedanken zur Frage, ob Mathematik „gelöst“ werden kann:</u></p>
+<p class="article-date"><time datetime="2026-11-03">3. November 2026</time> · aktualisiert am <time datetime="2026-12-08">8. Dezember 2026</time></p>
 
-<p>i) <strong>Die Mathematik ist prinzipiell unerschöpflich</strong>: a) in dem Sinne, dass man immer neue, möglicherweise interessante Axiome und Theorien herstellen kann (Axiomatische Unerschöpflichkeit), und b) in einem <em>technischeren</em> Sinne – das, was man in der Logik als „Inexhaustability“ bezeichnet und eng verwandt mit den Unvollständigkeitssätzen ist (<a href="https://books.google.com/books?id=6gJa6bjf374C">Franzén</a> spricht von „positiven Seite der Unvollständigkeit“). Dies nenne ich „formale Unerschöpflichkeit“.</p>
-<p>ii) <strong>Auch die besten KI-Modelle werden nicht alle mathematischen Probleme lösen</strong>: Man weiß nicht wirklich, wo die Grenze liegt. Aber dass es eine gibt, das ist gewiss. Und das schon bei sehr einfachen Dingen wie den Nachkommastellen von Pi. Es gibt schlichtweg physikalische Grenzen, die – selbst wenn man die gesamte Energie des Universums in Anspruch nähme –, die Berechnung nur bis zu einer bestimmten (endlichen) Anzahl möglich machen. Die Nachkommastelle danach wäre dann noch eine offene Frage; dasselbe gilt für eine bestimmte Länge an Beweisen oder für die Anzahl an Theoremen. Wie Hersh schreibt:</p>
-<blockquote lang="en"><p>“The physical bound on computation implies a bound on the number and length of theorems that will ever be proved” (Hersh (1997), S. 59)</p></blockquote><p>Ich denke, diesen Gedanken findet man auch bei Gödel und dieser stützt seinen Idealismus:</p>
-<blockquote><p>„Es ist erstaunlich, dass man in endlich vielen (und nicht einmal sehr vielen) Worten eine Zahl definieren kann, welche die Sandkörner [Atome] in der ganzen Welt übertrifft (und noch weit größere Zahlen). Das heißt: Die Idee beherrscht die materielle Welt vollkommen.“ (Kurt Gödel, Notizbücher, Max IV, S. 100)</p></blockquote>
+<p>Kevin Buzzard hat recht, wenn er in seinem Essay <a href="https://xenaproject.wordpress.com/2026/10/01/to-grieve-or-not-to-grieve/"><em>To grieve, or not to grieve?</em></a> schreibt, die Mathematik sei unendlich. Warum selbst die beste KI mit ihr nie fertig würde, sieht man schon an recht elementaren Beispielen (vgl. Abschnitt ii). Der wichtigeren Frage geht Buzzard damit jedoch aus dem Weg. Könnten uns irgendwann die <em>interessanten</em> mathematischen Resultate ausgehen, obwohl sich immer noch etwas beweisen ließe?</p>
 
-<p>iii) Relevanter ist möglicherweise aber die Frage, ob nicht <strong>die interessanten Resultate irgendwann ausgehen</strong>. Ich zitiere aus Bostrom, <em>Deep Utopia</em>, wo er im Zusammenhang mit der Frage nach einem interessanten Leben in einer technologisch ausgereiften Welt schreibt (S. 276 der PDF-Ausgabe):</p>
-<blockquote lang="en"><p>“I suspect something similar will eventually happen with our exploration of mathematical patterns, although it might take longer. Sure, there are infinitely many to be discovered, infinitely many truths to be established, requiring arbitrarily difficult proofs. But how many are there that are really deep and fundamental? How many results of a similar level of profoundness as, say, Cantor’s or Gödel’s theorems? I would guess a very finite number.”</p></blockquote><p>Terence Tao veranschaulicht die mögliche Knappheit fruchtbarer Probleme mit folgendem Vergleich:</p>
-<blockquote lang="en"><p>“a country or region can suffer a critical shortage of drinking water while simultaneously being surrounded by a massive ocean.” (<a href="https://mathstodon.xyz/@tao/117237320796901560">Terence Tao, 8. September 2026</a>)</p></blockquote>
+<h2>i) Zwei Arten von Unerschöpflichkeit</h2>
 
-<p>Wie könnte man das begründen? Kann man je wissen, dass man die wertvollsten Schätze bereits ausgegraben hat? Gehen uns die interessanten Resultate aus? Und wenn ja, wann?</p>
+<p><strong>Die Mathematik ist prinzipiell unerschöpflich.</strong></p>
+
+<p><strong>a) Axiomatische Unerschöpflichkeit.</strong> Man kann immer neue, womöglich interessante Axiome aufstellen und sehen, was sich daraus machen lässt.</p>
+
+<p><strong>b) Formale Unerschöpflichkeit.</strong> In <em>einem</em> technischeren Sinn spricht Franzén in <a href="https://books.google.com/books?id=6gJa6bjf374C">Inexhaustibility</a> von der „positiven Seite der Unvollständigkeit“. T sei widerspruchsfrei, effektiv axiomatisiert und enthalte genug Arithmetik. Con(T) heißt „T ist widerspruchsfrei“, Th(T) ist die Menge der Theoreme von T. T⁺ sei T mit dem zusätzlichen Axiom Con(T). Es gilt dann:</p>
+
+<p>T ⊬ Con(T) (Gödel II)<br>T⁺ ⊢ Con(T) (neues Axiom)<br>⇒ Th(T) ⊊ Th(T⁺) (T⁺ erweitert T)</p>
+
+<p>Wenn ich T für korrekt halte, halte ich auch Con(T) für wahr. Also kann ich mit T⁺ weitermachen. Franzén verfolgt solche Erweiterungen noch über unendlich viele Stufen hinaus.</p>
+
+<h2>ii) Physikalische Grenzen</h2>
+
+<p><strong>Auch die besten KI-Modelle werden nicht alle mathematischen Probleme lösen.</strong> Man weiß nicht wirklich, wo die Grenze liegt. Aber schon bei den Nachkommastellen von Pi kann man sich fragen, wie weit wir kämen, wenn wir alle Energie, die uns im Universum zugänglich ist, für diese eine Rechnung ausgäben. Wie lang unsere Liste dann auch wäre, sie hätte eine letzte Stelle. Pi hätte noch eine nächste. Ähnlich bei den Beweisen. Wie lang darf so ein Beweis sein, damit ihn in dieser Welt überhaupt noch jemand hinschreiben und lesen kann? Wie Hersh schreibt:</p>
+
+<blockquote><p>“The physical bound on computation implies a bound on the number and length of theorems that will ever be proved.” (Hersh (1997), S. 59)</p></blockquote>
+
+<h2>iii) Die interessanten Resultate</h2>
+
+<p>Relevanter ist möglicherweise aber die Frage, ob nicht <strong>die interessanten Resultate irgendwann ausgehen</strong>. Ich zitiere aus Bostrom, <em>Deep Utopia</em>, wo er im Zusammenhang mit der Frage nach einem interessanten Leben in einer technologisch ausgereiften Welt schreibt (S. 276 der PDF-Ausgabe):</p>
+
+<blockquote><p>“I suspect something similar will eventually happen with our exploration of mathematical patterns, although it might take longer. Sure, there are infinitely many to be discovered, infinitely many truths to be established, requiring arbitrarily difficult proofs. But how many are there that are really deep and fundamental? How many results of a similar level of profoundness as, say, Cantor’s or Gödel’s theorems? I would guess a very finite number.”</p></blockquote>
+
+<p>Nehmen wir die Geometrie. In einem <a href="https://www.dbnl.org/tekst/beec002jour04_01/beec002jour04_01_0027.php">Brief an Isaac Beeckman vom 26. März 1619</a> denkt Descartes über eine Einteilung ihrer Probleme nach. Welche gehen mit Geraden und Kreisen, wofür braucht man andere Kurven? Er hofft zeigen zu können,</p>
+
+<blockquote><p>« […] quales quaestiones solvi queant hoc vel illo modo et non altero, adeò ut penè nihil in Geometriâ supersit inveniendum. Infinitum quidem opus est, nec unius. »</p><p><small><em>([…] welche Fragen sich auf diese oder jene Weise lösen lassen und auf keine andere, sodass in der Geometrie fast nichts mehr zu entdecken übrig bliebe. Es ist freilich eine unermessliche Aufgabe, die ein Einzelner kaum bewältigen kann.)</em></small></p></blockquote>
+
+<p>Jahrhunderte später kommt die klassische Geometrie bei Davis und Hersh als Beispiel für ein Gebiet vor, das Anzeichen von Erschöpfung zeigt.</p>
+
+<blockquote><p>“In mathematics, many areas show signs of internal exhaustion—for example, the elementary geometry of the circle and the triangle, or the classical theory of functions of a complex variable.” (Philip J. Davis und Reuben Hersh, <a href="https://old.maa.org/press/maa-reviews/the-mathematical-experience">The Mathematical Experience</a>, S. 24)</p></blockquote>
+
+<p>Manche halten die klassische euklidische Geometrie sogar für ein <a href="https://math.ucr.edu/~res/math133/geometrynotes03b.f13.pdf#page=27">„dead field“</a>. Paul Erdős formulierte es 1982 etwas vorsichtiger so:</p>
+
+<blockquote><p>“Now some sort of classical Euclidean geometry perhaps is sort of <a href="https://users.renyi.hu/~p_erdos/1983-03.pdf#page=1">semi-dead</a>.”</p></blockquote>
+
+<p> Könnte dies das Schicksal der Mathematik insgesamt werden, wenn KI alle Probleme geschluckt hat?</p>
+
+<h2>iv) Diderot und Lagrange</h2>
+
+<p>Diderot hat sich sogar auf eine Zahl festgelegt. In den <a href="https://fr.wikisource.org/wiki/Pens%C3%A9es_sur_l%E2%80%99interpr%C3%A9tation_de_la_nature">Pensées sur l’interprétation de la nature</a> von 1754 wagt er die Prognose, dass binnen hundert Jahren in Europa keine drei großen Mathematiker mehr zu finden sein würden.</p>
+
+<blockquote><p>« Cette science s’arrêtera tout court, où l’auront laissée les Bernouilli, les Euler, les Maupertuis, les Clairaut, les Fontaine, les D’Alembert et les La Grange. »</p><p><small><em>(Diese Wissenschaft wird genau dort zum Stillstand kommen, wo die Bernoullis, Euler, Maupertuis, Clairaut, Fontaine, d’Alembert und Lagrange sie hinterlassen haben werden.)</em></small></p></blockquote>
+
+<p>Im nächsten Abschnitt fragt er, warum sich die Leute irgendwann anderen Gebieten zuwenden. Am Anfang kann man viel entdecken und sich damit einen Namen machen. Später wird beides schwieriger. Dies erinnert doch an unsere Zeit!</p>
+
+<p>Zu den Leuten, die Diderot da aufzählt, gehört Lagrange. Was hat der selbst davon gehalten? In einem <a href="https://fr.wikisource.org/wiki/Correspondance_de_Lagrange_avec_d%E2%80%99Alembert/Lettre_167">Brief an d’Alembert vom 21. September 1781</a> vergleicht er die Mathematik mit einer Mine.</p>
+
+<blockquote><p>« [L]a mine est presque déjà trop profonde, et [à] moins qu’on ne découvre de nouveaux filons il faudra tôt ou tard l’abandonner. »</p><p><small><em>(Die Mine ist schon beinahe zu tief, und wenn man keine neuen Erzadern entdeckt, wird man sie früher oder später aufgeben müssen.)</em></small></p></blockquote>
+
+<p>Ob da unten noch Erz liegt, ist für Lagrange nur die halbe Frage. Wo würde man denn als Nächstes graben? Wer schon einmal eine lange Liste offener Probleme durchgesehen hat, auf der Suche nach einem einzigen, das die Mühe lohnt, kennt die Schwierigkeit. Terence Tao hat dafür ein anderes Bild.</p>
+
+<blockquote><p>“Perhaps the following analogy can help: a country or region can suffer a critical shortage of drinking water while simultaneously being surrounded by a massive ocean.” (<a href="https://mathstodon.xyz/@tao/117237320796901560">Terence Tao, 8. September 2026</a>)</p></blockquote>
+
+<p>(Zur damaligen Debatte vgl. Jeff Johannes, <a href="https://www.cambridge.org/core/books/abs/from-calculus-to-computers/modern-geometry-after-the-end-of-mathematics/81E095FA04F5E2CA79C69B69FDFCA9D8">Modern Geometry after the End of Mathematics</a>, S. 93–98.)</p>
+
+<p>In <em>The Second Crisis of Mathematics</em> habe ich geschrieben, dass die Mathematik erst dann sterben kann, wenn sich niemand mehr für sie interessiert. Ich würde das immer noch so sagen. Bei Lagrange sieht man, wie wenig man über die Erzadern zu wissen braucht, um die Mine zu verlassen. Es reicht, dass sich anderswo leichter etwas finden lässt. Nur, wie sähe eigentlich der umgekehrte Fall aus? Woher wüsste man, selbst wenn man gerne weitergraben würde, dass da wirklich nichts mehr liegt?</p>
+
+<h2>v) Wann kennen wir die Grenze?</h2>
+
+<p>Kann man je wissen, dass man die wertvollsten Schätze bereits ausgegraben hat?</p>
+
+<p>Manchmal wissen wir tatsächlich, wo die Grenze liegt. Nach Émile Mathieus fünf sporadischen einfachen Gruppen vergingen über neunzig Jahre, bis Zvonimir Janko <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC336993/">1965 eine weitere vorstellte</a>.</p>
+
+<p>Heute wissen wir, dass es bis auf Isomorphie genau 26 gibt. Die lange Pause nach Mathieu war mit weiteren Funden vereinbar. Erst der <a href="https://math.berkeley.edu/~reb/papers/iccm/iccm.pdf#page=1">Klassifikationssatz für endliche einfache Gruppen</a> schließt eine siebenundzwanzigste aus.</p>
+
+<p>196 884. Die Zahl kommt in der Reihenentwicklung der modularen 𝑗-Funktion vor, vor dem linearen Term. <a href="https://math.berkeley.edu/~reb/papers/iccm/iccm.pdf#page=1">John McKay</a> hat sie sich offenbar noch einen Augenblick länger angesehen. Zieht man eins ab, bekommt man 196 883, und das ist eine Zahl, die man beim Monster wiederfindet, der größten der 26 sporadischen Gruppen. So viele Dimensionen braucht schon seine kleinste nichttriviale komplexe Darstellung.</p>
+
+<p>Nun hat das Monster, wie jede Gruppe, auch eine triviale Darstellung. Die ist eindimensional. Man kriegt die 196 884 also aus den Dimensionen zweier Darstellungen des Monsters zusammen. Ein Zufall? Hinter dieser kleinen Rechnung verbarg sich der Zusammenhang, den man später „Monstrous Moonshine“ genannt hat. <a href="https://math.berkeley.edu/~reb/papers/monster/monster.pdf#page=1">Richard Borcherds</a> hat die Vermutung bewiesen.</p>
+
+<p>Wie sähe ein solcher Beweis für Bostroms Behauptung aus? Schon bei der Frage, welche Resultate in seine Liste gehören, wüsste ich nicht weiter.</p>
+
+<h2>vi) Ein zweiter Euklid?</h2>
+
+<p>Descartes wollte die geometrischen Probleme danach einteilen, welche Mittel zu ihrer Lösung nötig sind (vgl. Abschnitt iii). <a href="https://mathshistory.st-andrews.ac.uk/Extras/Poincare_Future/">Poincaré</a> erinnert daran, wie oft sich schon geändert hat, was man überhaupt als Lösung gelten lässt.</p>
+
+<blockquote><p>“And then the meaning of the word solution has been extended; the insoluble problems have become the most interesting of all, and other problems hitherto undreamed of have presented themselves.”</p></blockquote>
+
+<p>Bei den Griechen Zirkel und Lineal, später das Ziehen von Wurzeln.</p>
+
+<p>Mich würde eine Ausweitung des Begriffs des Mathematischen überhaupt interessieren. Was ist ein mathematischer Gegenstand? Was ist die mathematische Methode? Gibt es vielleicht auch mathematische Gegenstände, zu denen gar kein formales Gegenstück existiert?</p>
+
 <h2>Quellen</h2>
 <ul>
-<li>Nick Bostrom: <em>Deep Utopia: Life and Meaning in a Solved World</em>. IdeaPress Publishing, 2024, S. 276 der vorliegenden PDF-Ausgabe (ohne gedruckte Seitenzählung).</li>
-<li>Reuben Hersh: <em>What Is Mathematics, Really?</em> Oxford University Press, New York 1997, S. 59. <a href="https://books.google.com/books?id=cocpm4oBKqwC">Google Books</a>.</li>
-<li>Torkel Franzén: <em>Inexhaustibility: A Non-Exhaustive Treatment</em>. Lecture Notes in Logic 16, Association for Symbolic Logic / A K Peters, 2004. <a href="https://books.google.com/books?id=6gJa6bjf374C">Google Books</a>.</li>
+<li>Kevin Buzzard, <a href="https://xenaproject.wordpress.com/2026/10/01/to-grieve-or-not-to-grieve/"><em>To grieve, or not to grieve?</em></a>. Xena, 1. Oktober 2026.</li>
+<li>Torkel Franzén, <a href="https://books.google.com/books?id=6gJa6bjf374C"><em>Inexhaustibility: A Non-Exhaustive Treatment</em></a>. Lecture Notes in Logic 16, Association for Symbolic Logic / A K Peters, 2004.</li>
+<li>Reuben Hersh, <a href="https://books.google.com/books?id=cocpm4oBKqwC"><em>What Is Mathematics, Really?</em></a>. Oxford University Press, 1997, S. 59.</li>
+<li>Nick Bostrom, <a href="https://www.simonandschuster.com/books/Deep-Utopia/Nick-Bostrom/9781646871643"><em>Deep Utopia: Life and Meaning in a Solved World</em></a>. IdeaPress Publishing, 2024, S. 276 der verwendeten PDF-Ausgabe.</li>
+<li>René Descartes, <a href="https://www.dbnl.org/tekst/beec002jour04_01/beec002jour04_01_0027.php"><em>Brief an Isaac Beeckman</em></a>. 26. März 1619. Lateinischer Text in der Digitale Bibliotheek voor de Nederlandse Letteren.</li>
+<li>Philip J. Davis und Reuben Hersh, <a href="https://old.maa.org/press/maa-reviews/the-mathematical-experience"><em>The Mathematical Experience</em></a>. Kapitel „How Much Mathematics Can There Be?“, S. 24.</li>
+<li>University of California, Riverside, <a href="https://math.ucr.edu/~res/math133/geometrynotes03b.f13.pdf#page=27"><em>Vorlesungsnotizen zur euklidischen Geometrie</em></a>. Zur Bezeichnung „dead field“, PDF-S. 27.</li>
+<li>Paul Erdős, <a href="https://users.renyi.hu/~p_erdos/1983-03.pdf#page=1"><em>Combinatorial Problems in Geometry</em></a>. Vortrag in Dunedin, 1982. Mathematical Chronicle 12 (1983), S. 35–54, hier S. 35.</li>
+<li>Denis Diderot, <a href="https://fr.wikisource.org/wiki/Pens%C3%A9es_sur_l%E2%80%99interpr%C3%A9tation_de_la_nature"><em>Pensées sur l’interprétation de la nature</em></a>. Fassung von 1754, Abschnitte IV–V.</li>
+<li>Joseph-Louis Lagrange, <a href="https://fr.wikisource.org/wiki/Correspondance_de_Lagrange_avec_d%E2%80%99Alembert/Lettre_167"><em>Brief an Jean Le Rond d’Alembert</em></a>. 21. September 1781. Correspondance de Lagrange avec d’Alembert, Brief 167.</li>
+<li>Terence Tao, <a href="https://mathstodon.xyz/@tao/117237320796901560"><em>Beitrag auf Mathstodon</em></a>. 8. September 2026.</li>
+<li>Jeff Johannes, <a href="https://www.cambridge.org/core/books/abs/from-calculus-to-computers/modern-geometry-after-the-end-of-mathematics/81E095FA04F5E2CA79C69B69FDFCA9D8"><em>Modern Geometry after the End of Mathematics</em></a>. In: From Calculus to Computers, 2005, S. 93–98.</li>
+<li>Anton Steinfadt, <a href="https://proofsandprompts.com/2026/12/03/the-second-crisis-of-mathematics/"><em>The Second Crisis of Mathematics</em></a>. Proofs and Prompts, 3. Dezember 2026.</li>
+<li>Zvonimir Janko, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC336993/"><em>A New Finite Simple Group with Abelian 2-Sylow Subgroups</em></a>. Proceedings of the National Academy of Sciences 53 (1965), S. 657–658.</li>
+<li>Richard E. Borcherds, <a href="https://math.berkeley.edu/~reb/papers/iccm/iccm.pdf#page=1"><em>Problems in Moonshine</em></a>. S. 1, zur Klassifikation der sporadischen Gruppen und zu McKays Beobachtung.</li>
+<li>Richard E. Borcherds, <a href="https://math.berkeley.edu/~reb/papers/monster/monster.pdf#page=1"><em>Monstrous Moonshine and Monstrous Lie Superalgebras</em></a>. Inventiones Mathematicae 109 (1992), S. 405–444.</li>
+<li>Henri Poincaré, <a href="https://mathshistory.st-andrews.ac.uk/Extras/Poincare_Future/"><em>The Future of Mathematics</em></a>. In: Science et méthode (1908). Englische Übersetzung von Francis Maitland (1914), wiedergegeben bei MacTutor.</li>
 </ul>
 <p class="article-back"><a href="notizen.html">← Zurück zu Collectanea</a></p>
 </article>
