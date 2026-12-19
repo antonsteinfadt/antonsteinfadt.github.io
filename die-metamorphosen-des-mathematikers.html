@@ -8,9 +8,11 @@
 <style>
 article { text-align: left; }
 article header, article .article-back { text-align: center; }
-article p.role { margin: 1em 0 .25em; }
-article ul { list-style-position: outside; margin: .25em 0 1em; padding-left: 1.5em; }
-article li { text-align: left; margin: .2em 0; }
+article ol.roles { list-style-position: outside; margin: 1em 0; padding-left: 1.8em; }
+article ol.roles > li { text-align: left; margin: .8em 0; }
+article p.role { margin: 0 0 .15em; }
+article ol.roles ul { list-style-type: disc; list-style-position: outside; margin: .15em 0 0; padding-left: 1.15em; }
+article ol.roles ul li { text-align: left; margin: .15em 0; }
 @media print { body > nav, .article-back, body > footer { display: none; } }
 </style>
 </head>
@@ -30,196 +32,181 @@ article li { text-align: left; margin: .2em 0; }
 
 <p>In der Debatte um die KI-Disruption sind in den letzten Monaten die unterschiedlichsten Bilder für die künftige Rolle der Mathematiker aufgetaucht. Ich habe mal ein paar davon gesammelt, vom Bergmann bis zum umgekehrten Zentauren.</p>
 
-<h2>Ideen, Begriffe, Theorien</h2>
-
-<p class="role"><strong>1. Fachphilosophen</strong> <a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>philosopher of a field</em></a> (Bunina &amp; Miasnikov, Nov. 2026)</p>
-
-<ul>
-  <li>Über die Grundlagen und Grenzen eines Fachgebiets nachdenken</li>
-  <li>Welche Fragen sind überhaupt interessant? In welche Richtung sollte sich das Gebiet entwickeln?</li>
-</ul>
-
-<p class="role"><strong>2. Theoriebildner und Forschungsarchitekten</strong> <a href="https://guanyangwang.github.io/blog/mathematicians-llm-era.html"><em>theory builders</em></a> (Wang, Aug. 2026), <a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>research architect</em></a> (Bunina &amp; Miasnikov, Nov. 2026), <a href="https://arxiv.org/html/2609.15289v1"><em>artisanal mathematician</em></a> (Levine, Sept. 2026)</p>
-
-<ul>
-  <li>Selbst neue Begriffe, Definitionen und Theorien entwickeln</li>
-  <li>Größere Forschungsprogramme entwerfen, KI-Agenten koordinieren</li>
-  <li>Mathematik auch weiterhin als menschliches Handwerk verstehen</li>
-</ul>
-
-<p class="role"><strong>3. Brückenbauer</strong> <a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>connector</em></a> (Bunina &amp; Miasnikov, Nov. 2026)</p>
-
-<ul>
-  <li>Gemeinsame Strukturen in scheinbar unabhängigen Gebieten erkennen</li>
-  <li>Ideen und Methoden zwischen verschiedenen Wissenschaften übertragen</li>
-</ul>
-
-<p class="role"><strong>4. Bergmänner</strong> <a href="https://proofsandprompts.com/2026/11/12/on-ai-and-progress-in-mathematics-dreaming-a-mathematical-universal-machine/"><em>miner</em></a> (Runge, Nov. 2026)</p>
-
-<ul>
-  <li>Gezielt nach Ideen außerhalb des gegenwärtigen Horizonts der KI suchen</li>
-  <li>Mit diesen Entdeckungen wiederum den Horizont der KI erweitern</li>
-</ul>
-
-<h2>Mathematik als experimentelle Wissenschaft</h2>
-
-<p class="role"><strong>5. Experimentalisten</strong> <a href="https://arxiv.org/abs/2611.31523"><em>experimentalists</em></a> (Hadari &amp; Koberda, Nov. 2026), <a href="https://proofsandprompts.com/2026/11/18/mathematics-from-deductive-science-to-actually-an-experimental-science/"><em>mathematical experimentation</em></a> (Veríssimo, Nov. 2026)</p>
-
-<ul>
-  <li>Mit mathematischen Gegenständen experimentieren, Phänomene beobachten, Vermutungen entwickeln</li>
-  <li>Das eigentliche Beweisen weitgehend der KI überlassen</li>
-</ul>
-
-<p class="role"><strong>6. Forscher an Problemfamilien und Beweisvarianten</strong> <a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf#page=13"><em>population surveys</em></a>, <a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf#page=28"><em>neighborhood of a theorem</em></a>, <a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf#page=28"><em>ablation studies</em></a> (Tao, Okt. 2026)</p>
-
-<ul>
-  <li>Eine Methode auf tausende Probleme anwenden und schauen, wo sie funktioniert und warum</li>
-  <li>Was passiert, wenn man einzelne Voraussetzungen eines Satzes weglässt?</li>
-  <li>Welche Hilfsmittel braucht man für einen Beweis wirklich? Geht es auch elementarer?</li>
-</ul>
-
-<h2>Entwicklung der KI und ihrer Werkzeuge</h2>
-
-<p class="role"><strong>7. KI-Entwickler</strong> <a href="https://arxiv.org/html/2603.03684v1"><em>AI developers</em></a> (Avigad, März 2026), <a href="https://proofsandprompts.com/2026/11/12/on-ai-and-progress-in-mathematics-dreaming-a-mathematical-universal-machine/"><em>designing the Machine itself</em></a> (Runge, Nov. 2026)</p>
-
-<ul>
-  <li>KI-Systeme entwickeln und verbessern, die autonom mathematische Forschung betreiben</li>
-  <li>Wettbewerb zwischen verschiedenen mathematischen KI-Systemen</li>
-  <li>Zum Beispiel <a href="https://math.berkeley.edu/~fengt/">Tony Feng</a>, <a href="https://zawagner22.github.io/">Adam Zsolt Wagner</a>, <a href="https://physicstoday.aip.org/news/q-a-ken-ono-feared-ai-now-he-trains-it">Ken Ono</a> und <a href="https://axiommath.ai/research/primes-almost-surely-partially-regular/">Carina Hong</a></li>
-</ul>
-
-<p class="role"><strong>8. Werkzeugbauer</strong> <a href="https://arxiv.org/html/2605.13171v1"><em>tool builders</em></a> (Firsching et al., Mai 2026)</p>
-
-<ul>
-  <li>Beweisassistenten, Forschungssoftware und mathematische Datenbanken entwickeln</li>
-  <li>Gemeinsame Infrastruktur aufbauen und pflegen (Lean, Mathlib etc.)</li>
-</ul>
-
-<h2>Bewertung und Verantwortung</h2>
-
-<p class="role"><strong>9. Prüfer von Anwendungen</strong> <a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf#page=29"><em>analyze the failure modes</em></a> (Tao, Okt. 2026)</p>
-
-<ul>
-  <li>Der Satz ist bewiesen. Aber sind seine Voraussetzungen in dem Fall, auf den wir ihn anwenden wollen, überhaupt erfüllt?</li>
-  <li>Was kann bei der Anwendung schiefgehen und mit welchen Folgen?</li>
-</ul>
-
-<p class="role"><strong>10. Kritiker</strong> <a href="https://sites.math.washington.edu/~burdzy/math_ai_rad.php"><em>critics</em></a> (Burdzy, Sept. 2026)</p>
-
-<ul>
-  <li>Originalität, Schönheit und Bedeutung maschineller Resultate beurteilen</li>
-  <li>Was ist an einem Ergebnis eigentlich neu? Was lernen wir daraus?</li>
-</ul>
-
-<p class="role"><strong>11. Bürgen</strong> <a href="https://proofsandprompts.com/2026/11/19/who-answers-for-a-proof-what-the-person-who-presents-it-commits-to-even-once-it-is-verified/"><em>answer for a result</em></a> (Fernández Tamames, Nov. 2026)</p>
-
-<ul>
-  <li>Mit dem eigenen Namen für KI-generierte Ergebnisse einstehen</li>
-  <li>Einwände beantworten, Fehler korrigieren, wissenschaftliche Verantwortung übernehmen</li>
-</ul>
-
-<h2>Umgang mit dem mathematischen Wissen</h2>
-
-<p class="role"><strong>12. Kartographen</strong> <a href="https://proofsandprompts.com/2026/11/18/why-the-future-of-mathematics-belongs-to-human-judgment/"><em>cartographer of significance</em></a> (Anonym, Nov. 2026), <a href="https://valuevar.wordpress.com/2026/10/01/mathematics-and-the-ai-crisis/"><em>curators</em></a> (Helfgott, Okt. 2026)</p>
-
-<ul>
-  <li>Gemeinsam mit KI die mathematische Wissenslandschaft erkunden, strukturieren und verwalten</li>
-  <li>Zusammenhänge und bisher unerforschte Gebiete sichtbar machen</li>
-</ul>
-
-<p class="role"><strong>13. Archivare</strong> <a href="https://proofsandprompts.com/2026/12/04/why-i-started-openmath-making-unfinished-mathematics-public/"><em>unfinished mathematical research</em></a> (Dong, Dez. 2026)</p>
-
-<ul>
-  <li>Auch gescheiterte Lösungsversuche, Teilbeweise und aufgegebene Forschungsrichtungen dokumentieren</li>
-  <li>Unfertige Mathematik für die spätere Weiterarbeit zugänglich machen</li>
-</ul>
-
-<p class="role"><strong>14. Restauratoren</strong> <a href="https://proofsandprompts.com/2026/10/21/mathematics-of-the-future/"><em>big cleanup</em></a> (Etingof &amp; Gerovitch, Okt. 2026)</p>
-
-<ul>
-  <li>Mithilfe von KI die gesamte bisherige mathematische Literatur aufarbeiten</li>
-  <li>Alte Beweislücken schließen, Fehler korrigieren, Unklarheiten beseitigen</li>
-</ul>
-
-<p class="role"><strong>15. Priester</strong> <a href="https://logangraves.com/priest-monk-mathematician"><em>the priest</em></a> (Graves, Sept. 2026), <a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>the explainer</em></a> (Bunina &amp; Miasnikov, Nov. 2026)</p>
-
-<ul>
-  <li>Maschinell erzeugte Erkenntnisse interpretieren und in menschlich verständliche Begriffe übersetzen</li>
-  <li>Intuitionen und Anschauungen für die von der KI entdeckte Mathematik entwickeln</li>
-</ul>
-
-<h2>Ausbildung und mathematische Gemeinschaft</h2>
-
-<p class="role"><strong>16. Mentoren</strong> <a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>mentor and culture-builder</em></a> (Bunina &amp; Miasnikov, Nov. 2026)</p>
-
-<ul>
-  <li>Mathematische Intuition, Kreativität und Urteilskraft vermitteln</li>
-  <li>Die menschliche mathematische Forschungskultur an die nächste Generation weitergeben</li>
-</ul>
-
-<p class="role"><strong>17. Examinatoren</strong> <a href="https://proofsandprompts.com/2026/11/01/a-new-system-of-accreditation/"><em>examiner</em></a> (Ng, Nov. 2026)</p>
-
-<ul>
-  <li>Mathematiker ihre eigenen Forschungsarbeiten öffentlich verteidigen lassen</li>
-  <li>Individuelle mathematische Kompetenz und tatsächliches Verständnis beurteilen</li>
-</ul>
-
-<p class="role"><strong>18. Bürgerforscher</strong> <a href="https://newsroom.ucla.edu/magazine/terence-tao-math-artificial-intelligence-alpha-research"><em>citizen science</em></a> (Wolpert im Gespräch mit Tao, Okt. 2026), <a href="https://proofsandprompts.com/2026/11/06/its-a-great-time-to-be-an-amateur-mathematician/"><em>amateur mathematician</em></a> (Gargava, Nov. 2026)</p>
-
-<ul>
-  <li>Demokratisierung mathematischer Forschung durch allgemein verfügbare KI</li>
-  <li>Zusammenarbeit professioneller Mathematiker mit ambitionierten Amateuren</li>
-</ul>
-
-<h2>Arbeitsteilung zwischen Mensch und KI</h2>
-
-<p class="role"><strong>19. Zentauren bzw. Cyborgs</strong> <a href="https://proofsandprompts.com/2026/08/25/the-reverse-centaur-problem-llms-and-the-choices-ahead/"><em>centaurs</em></a> (Wildon, Aug. 2026), <a href="https://logangraves.com/priest-monk-mathematician"><em>cyborg mathematician</em></a> (Graves, Sept. 2026)</p>
-
-<ul>
-  <li>Mensch und KI betreiben gemeinsam mathematische Forschung (Beispiel <a href="https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/">Levent Alpöge</a>)</li>
-  <li>Gegenseitige Ergänzung menschlicher und maschineller Fähigkeiten</li>
-  <li>Möglicherweise nur eine Übergangsphase</li>
-</ul>
-
-<p class="role"><strong>20. Umgekehrte Zentauren</strong> <a href="https://proofsandprompts.com/2026/08/25/the-reverse-centaur-problem-llms-and-the-choices-ahead/"><em>reverse centaurs</em></a> (Wildon, Aug. 2026)</p>
-
-<ul>
-  <li>Mathematiker als Hilfskräfte autonomer Forschungssysteme</li>
-  <li>Teilideen liefern, Literaturhinweise geben, die Publikationsflut begutachten</li>
-  <li>Eher dystopisches Szenario, Verlust wissenschaftlicher Autonomie</li>
-</ul>
-
-<h2>Gesellschaftliche Funktion der Mathematik</h2>
-
-<p class="role"><strong>21. Gemeinwohlorientierte Mathematiker</strong> <a href="https://arxiv.org/html/2609.15289v1"><em>civic mathematician</em></a> (Levine, Sept. 2026)</p>
-
-<ul>
-  <li>Forschungsprobleme gezielt nach ihrem gesellschaftlichen Nutzen auswählen</li>
-  <li>Insbesondere mathematische Forschung zur Sicherheit und Kontrollierbarkeit von KI</li>
-</ul>
-
-<p class="role"><strong>22. Intellektuelle Reserve</strong> <a href="https://terrytao.wordpress.com/2026/09/24/were-gonna-need-a-lot-more-mathematicians/"><em>deployable intellectual reserve</em></a> (Sahai, Sept. 2026), <a href="https://proofsandprompts.com/2026/10/21/mathematics-of-the-future/"><em>fire departments</em></a> (Etingof &amp; Gerovitch, Okt. 2026)</p>
-
-<ul>
-  <li>Menschliche mathematische Expertise langfristig aufrechterhalten, auch wenn sie gerade nicht gebraucht wird</li>
-  <li>Bei Krisen oder folgenreichen, bislang unverstandenen KI-Entdeckungen kurzfristig mobilisieren</li>
-</ul>
-
-<h2>Mathematik als Selbstzweck</h2>
-
-<p class="role"><strong>23. Denksportler</strong> <a href="https://www.siam.org/publications/siam-news/articles/ai-threats-and-opportunities-in-pure-and-applied-mathematics/"><em>intellectual sports</em></a> (Toledo, Nov. 2026)</p>
-
-<ul>
-  <li>Mathematik als intellektueller Wettkampfsport unter selbst auferlegten Beschränkungen</li>
-  <li>Menschlicher Leistungsvergleich trotz maschineller Überlegenheit, ähnlich wie heute beim Schach</li>
-</ul>
-
-<p class="role"><strong>24. Mönche</strong> <a href="https://logangraves.com/priest-monk-mathematician"><em>the monk</em></a> (Graves, Sept. 2026)</p>
-
-<ul>
-  <li>Kontemplative Betrachtung mathematischer Schönheit um ihrer selbst willen</li>
-  <li>Geistige Vertiefung und gemeinschaftliche Erfahrung mathematischer Wahrheit</li>
-</ul>
+<ol class="roles">
+  <li>
+    <p class="role"><strong>Fachphilosophen</strong> <a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>philosopher of a field</em></a> (Bunina &amp; Miasnikov, Nov. 2026)</p>
+    <ul>
+      <li>Über die Grundlagen und Grenzen eines Fachgebiets nachdenken</li>
+      <li>Welche Fragen sind überhaupt interessant? In welche Richtung sollte sich das Gebiet entwickeln?</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Theoriebildner und Forschungsarchitekten</strong> <a href="https://guanyangwang.github.io/blog/mathematicians-llm-era.html"><em>theory builders</em></a> (Wang, Aug. 2026), <a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>research architect</em></a> (Bunina &amp; Miasnikov, Nov. 2026), <a href="https://arxiv.org/html/2609.15289v1"><em>artisanal mathematician</em></a> (Levine, Sept. 2026)</p>
+    <ul>
+      <li>Selbst neue Begriffe, Definitionen und Theorien entwickeln</li>
+      <li>Größere Forschungsprogramme entwerfen, KI-Agenten koordinieren</li>
+      <li>Mathematik auch weiterhin als menschliches Handwerk verstehen</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Brückenbauer</strong> <a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>connector</em></a> (Bunina &amp; Miasnikov, Nov. 2026)</p>
+    <ul>
+      <li>Gemeinsame Strukturen in scheinbar unabhängigen Gebieten erkennen</li>
+      <li>Ideen und Methoden zwischen verschiedenen Wissenschaften übertragen</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Bergmänner</strong> <a href="https://proofsandprompts.com/2026/11/12/on-ai-and-progress-in-mathematics-dreaming-a-mathematical-universal-machine/"><em>miner</em></a> (Runge, Nov. 2026)</p>
+    <ul>
+      <li>Gezielt nach Ideen außerhalb des gegenwärtigen Horizonts der KI suchen</li>
+      <li>Mit diesen Entdeckungen wiederum den Horizont der KI erweitern</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Experimentalisten</strong> <a href="https://arxiv.org/abs/2611.31523"><em>experimentalists</em></a> (Hadari &amp; Koberda, Nov. 2026), <a href="https://proofsandprompts.com/2026/11/18/mathematics-from-deductive-science-to-actually-an-experimental-science/"><em>mathematical experimentation</em></a> (Veríssimo, Nov. 2026)</p>
+    <ul>
+      <li>Mit mathematischen Gegenständen experimentieren, Phänomene beobachten, Vermutungen entwickeln</li>
+      <li>Das eigentliche Beweisen weitgehend der KI überlassen</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Forscher an Problemfamilien und Beweisvarianten</strong> <a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf#page=13"><em>population surveys</em></a>, <a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf#page=28"><em>neighborhood of a theorem</em></a>, <a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf#page=28"><em>ablation studies</em></a> (Tao, Okt. 2026)</p>
+    <ul>
+      <li>Eine Methode auf tausende Probleme anwenden und schauen, wo sie funktioniert und warum</li>
+      <li>Was passiert, wenn man einzelne Voraussetzungen eines Satzes weglässt?</li>
+      <li>Welche Hilfsmittel braucht man für einen Beweis wirklich? Geht es auch elementarer?</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>KI-Entwickler</strong> <a href="https://arxiv.org/html/2603.03684v1"><em>AI developers</em></a> (Avigad, März 2026), <a href="https://proofsandprompts.com/2026/11/12/on-ai-and-progress-in-mathematics-dreaming-a-mathematical-universal-machine/"><em>designing the Machine itself</em></a> (Runge, Nov. 2026)</p>
+    <ul>
+      <li>KI-Systeme entwickeln und verbessern, die autonom mathematische Forschung betreiben</li>
+      <li>Wettbewerb zwischen verschiedenen mathematischen KI-Systemen</li>
+      <li>Zum Beispiel <a href="https://math.berkeley.edu/~fengt/">Tony Feng</a>, <a href="https://zawagner22.github.io/">Adam Zsolt Wagner</a>, <a href="https://physicstoday.aip.org/news/q-a-ken-ono-feared-ai-now-he-trains-it">Ken Ono</a> und <a href="https://axiommath.ai/research/primes-almost-surely-partially-regular/">Carina Hong</a></li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Werkzeugbauer</strong> <a href="https://arxiv.org/html/2605.13171v1"><em>tool builders</em></a> (Firsching et al., Mai 2026)</p>
+    <ul>
+      <li>Beweisassistenten, Forschungssoftware und mathematische Datenbanken entwickeln</li>
+      <li>Gemeinsame Infrastruktur aufbauen und pflegen (Lean, Mathlib etc.)</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Prüfer von Anwendungen</strong> <a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf#page=29"><em>analyze the failure modes</em></a> (Tao, Okt. 2026)</p>
+    <ul>
+      <li>Der Satz ist bewiesen. Aber sind seine Voraussetzungen in dem Fall, auf den wir ihn anwenden wollen, überhaupt erfüllt?</li>
+      <li>Was kann bei der Anwendung schiefgehen und mit welchen Folgen?</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Kritiker</strong> <a href="https://sites.math.washington.edu/~burdzy/math_ai_rad.php"><em>critics</em></a> (Burdzy, Sept. 2026)</p>
+    <ul>
+      <li>Originalität, Schönheit und Bedeutung maschineller Resultate beurteilen</li>
+      <li>Was ist an einem Ergebnis eigentlich neu? Was lernen wir daraus?</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Bürgen</strong> <a href="https://proofsandprompts.com/2026/11/19/who-answers-for-a-proof-what-the-person-who-presents-it-commits-to-even-once-it-is-verified/"><em>answer for a result</em></a> (Fernández Tamames, Nov. 2026)</p>
+    <ul>
+      <li>Mit dem eigenen Namen für KI-generierte Ergebnisse einstehen</li>
+      <li>Einwände beantworten, Fehler korrigieren, wissenschaftliche Verantwortung übernehmen</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Kartographen</strong> <a href="https://proofsandprompts.com/2026/11/18/why-the-future-of-mathematics-belongs-to-human-judgment/"><em>cartographer of significance</em></a> (Anonym, Nov. 2026), <a href="https://valuevar.wordpress.com/2026/10/01/mathematics-and-the-ai-crisis/"><em>curators</em></a> (Helfgott, Okt. 2026)</p>
+    <ul>
+      <li>Gemeinsam mit KI die mathematische Wissenslandschaft erkunden, strukturieren und verwalten</li>
+      <li>Zusammenhänge und bisher unerforschte Gebiete sichtbar machen</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Archivare</strong> <a href="https://proofsandprompts.com/2026/12/04/why-i-started-openmath-making-unfinished-mathematics-public/"><em>unfinished mathematical research</em></a> (Dong, Dez. 2026)</p>
+    <ul>
+      <li>Auch gescheiterte Lösungsversuche, Teilbeweise und aufgegebene Forschungsrichtungen dokumentieren</li>
+      <li>Unfertige Mathematik für die spätere Weiterarbeit zugänglich machen</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Restauratoren</strong> <a href="https://proofsandprompts.com/2026/10/21/mathematics-of-the-future/"><em>big cleanup</em></a> (Etingof &amp; Gerovitch, Okt. 2026)</p>
+    <ul>
+      <li>Mithilfe von KI die gesamte bisherige mathematische Literatur aufarbeiten</li>
+      <li>Alte Beweislücken schließen, Fehler korrigieren, Unklarheiten beseitigen</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Priester</strong> <a href="https://logangraves.com/priest-monk-mathematician"><em>the priest</em></a> (Graves, Sept. 2026), <a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>the explainer</em></a> (Bunina &amp; Miasnikov, Nov. 2026)</p>
+    <ul>
+      <li>Maschinell erzeugte Erkenntnisse interpretieren und in menschlich verständliche Begriffe übersetzen</li>
+      <li>Intuitionen und Anschauungen für die von der KI entdeckte Mathematik entwickeln</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Mentoren</strong> <a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>mentor and culture-builder</em></a> (Bunina &amp; Miasnikov, Nov. 2026)</p>
+    <ul>
+      <li>Mathematische Intuition, Kreativität und Urteilskraft vermitteln</li>
+      <li>Die menschliche mathematische Forschungskultur an die nächste Generation weitergeben</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Examinatoren</strong> <a href="https://proofsandprompts.com/2026/11/01/a-new-system-of-accreditation/"><em>examiner</em></a> (Ng, Nov. 2026)</p>
+    <ul>
+      <li>Mathematiker ihre eigenen Forschungsarbeiten öffentlich verteidigen lassen</li>
+      <li>Individuelle mathematische Kompetenz und tatsächliches Verständnis beurteilen</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Bürgerforscher</strong> <a href="https://newsroom.ucla.edu/magazine/terence-tao-math-artificial-intelligence-alpha-research"><em>citizen science</em></a> (Wolpert im Gespräch mit Tao, Okt. 2026), <a href="https://proofsandprompts.com/2026/11/06/its-a-great-time-to-be-an-amateur-mathematician/"><em>amateur mathematician</em></a> (Gargava, Nov. 2026)</p>
+    <ul>
+      <li>Demokratisierung mathematischer Forschung durch allgemein verfügbare KI</li>
+      <li>Zusammenarbeit professioneller Mathematiker mit ambitionierten Amateuren</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Zentauren bzw. Cyborgs</strong> <a href="https://proofsandprompts.com/2026/08/25/the-reverse-centaur-problem-llms-and-the-choices-ahead/"><em>centaurs</em></a> (Wildon, Aug. 2026), <a href="https://logangraves.com/priest-monk-mathematician"><em>cyborg mathematician</em></a> (Graves, Sept. 2026)</p>
+    <ul>
+      <li>Mensch und KI betreiben gemeinsam mathematische Forschung (Beispiel <a href="https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/">Levent Alpöge</a>)</li>
+      <li>Gegenseitige Ergänzung menschlicher und maschineller Fähigkeiten</li>
+      <li>Möglicherweise nur eine Übergangsphase</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Umgekehrte Zentauren</strong> <a href="https://proofsandprompts.com/2026/08/25/the-reverse-centaur-problem-llms-and-the-choices-ahead/"><em>reverse centaurs</em></a> (Wildon, Aug. 2026)</p>
+    <ul>
+      <li>Mathematiker als Hilfskräfte autonomer Forschungssysteme</li>
+      <li>Teilideen liefern, Literaturhinweise geben, die Publikationsflut begutachten</li>
+      <li>Eher dystopisches Szenario, Verlust wissenschaftlicher Autonomie</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Gemeinwohlorientierte Mathematiker</strong> <a href="https://arxiv.org/html/2609.15289v1"><em>civic mathematician</em></a> (Levine, Sept. 2026)</p>
+    <ul>
+      <li>Forschungsprobleme gezielt nach ihrem gesellschaftlichen Nutzen auswählen</li>
+      <li>Insbesondere mathematische Forschung zur Sicherheit und Kontrollierbarkeit von KI</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Intellektuelle Reserve</strong> <a href="https://terrytao.wordpress.com/2026/09/24/were-gonna-need-a-lot-more-mathematicians/"><em>deployable intellectual reserve</em></a> (Sahai, Sept. 2026), <a href="https://proofsandprompts.com/2026/10/21/mathematics-of-the-future/"><em>fire departments</em></a> (Etingof &amp; Gerovitch, Okt. 2026)</p>
+    <ul>
+      <li>Menschliche mathematische Expertise langfristig aufrechterhalten, auch wenn sie gerade nicht gebraucht wird</li>
+      <li>Bei Krisen oder folgenreichen, bislang unverstandenen KI-Entdeckungen kurzfristig mobilisieren</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Denksportler</strong> <a href="https://www.siam.org/publications/siam-news/articles/ai-threats-and-opportunities-in-pure-and-applied-mathematics/"><em>intellectual sports</em></a> (Toledo, Nov. 2026)</p>
+    <ul>
+      <li>Mathematik als intellektueller Wettkampfsport unter selbst auferlegten Beschränkungen</li>
+      <li>Menschlicher Leistungsvergleich trotz maschineller Überlegenheit, ähnlich wie heute beim Schach</li>
+    </ul>
+  </li>
+  <li>
+    <p class="role"><strong>Mönche</strong> <a href="https://logangraves.com/priest-monk-mathematician"><em>the monk</em></a> (Graves, Sept. 2026)</p>
+    <ul>
+      <li>Kontemplative Betrachtung mathematischer Schönheit um ihrer selbst willen</li>
+      <li>Geistige Vertiefung und gemeinschaftliche Erfahrung mathematischer Wahrheit</li>
+    </ul>
+  </li>
+</ol>
 
 <p class="article-back"><a href="notizen.html">← Zurück zu Collectanea</a></p>
 </article></main>
