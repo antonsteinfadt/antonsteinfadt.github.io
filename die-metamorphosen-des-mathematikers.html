@@ -9,18 +9,15 @@
 article { text-align: left; }
 article header, article .article-back { text-align: center; }
 .table-scroll { overflow-x: auto; margin: 1em 0; }
-.roles-table { width: 100%; min-width: 700px; border-collapse: collapse; table-layout: fixed; font-size: .94em; line-height: 1.29; }
-.roles-table .role-col { width: 32%; }
-.roles-table .activities-col { width: 50%; }
-.roles-table .sources-col { width: 18%; }
-.roles-table th, .roles-table td { vertical-align: top; text-align: left; padding: .36em .55em .62em 0; overflow-wrap: break-word; }
-.roles-table th:last-child, .roles-table td:last-child { padding-right: 0; }
-.roles-table thead th { border-bottom: 1px solid #777; padding-bottom: .35em; }
+.roles-table { width: 100%; min-width: 550px; border-collapse: collapse; table-layout: fixed; font-size: .94em; line-height: 1.29; border: 1px solid black; }
+.roles-table .role-col { width: 40%; }
+.roles-table .activities-col { width: 60%; }
+.roles-table th, .roles-table td { border: 1px solid black; vertical-align: top; text-align: left; padding: .4em .5em; overflow-wrap: break-word; }
+.roles-table thead th { text-align: center; }
 .roles-table tbody th { font-weight: normal; hyphens: auto; }
-.roles-table .original-terms, .roles-table .citations { font-size: .95em; }
-.roles-table .original-terms { margin-top: .12em; }
-.roles-table .original-terms > div + div, .roles-table .citations > div + div { margin-top: .2em; }
-.roles-table ul { list-style-type: disc; list-style-position: outside; margin: 0; padding-left: 1.05em; }
+.roles-table .role-meta { margin-top: .15em; font-size: .95em; }
+.roles-table .role-meta > div + div { margin-top: .18em; }
+.roles-table ul { list-style-type: disc; list-style-position: outside; margin: 0; padding-left: 1.1em; }
 .roles-table li { text-align: left; margin: 0 0 .12em; }
 .roles-table li:last-child { margin-bottom: 0; }
 @media print { .table-scroll { overflow: visible; } .roles-table { min-width: 0; font-size: .88em; } .roles-table thead { display: table-header-group; } .roles-table tr { break-inside: avoid; } }
@@ -45,21 +42,20 @@ article header, article .article-back { text-align: center; }
 
 <div class="table-scroll" tabindex="0" role="region" aria-label="Mathematische Tätigkeitsfelder">
 <table class="roles-table">
-  <colgroup><col class="role-col"><col class="activities-col"><col class="sources-col"></colgroup>
-  <thead><tr><th scope="col">Rolle</th><th scope="col">Tätigkeiten</th><th scope="col">Autoren, Datum</th></tr></thead>
+  <colgroup><col class="role-col"><col class="activities-col"></colgroup>
+  <thead><tr><th scope="col">Rolle</th><th scope="col">Tätigkeiten</th></tr></thead>
   <tbody>
     <tr>
-      <th scope="row"><strong class="role-name">1. Fachphilosophen</strong><div class="original-terms"><div><a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>philosopher of a field</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">1. Fachphilosophen</strong><div class="role-meta"><div><a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>philosopher of a field</em></a> (Bunina &amp; Miasnikov, Nov. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Über die Grundlagen und Grenzen eines Fachgebiets nachdenken</li>
         <li>Welche Fragen sind überhaupt interessant? In welche Richtung sollte sich das Gebiet entwickeln?</li>
         </ul>
       </td>
-      <td class="citations"><div>Bunina &amp; Miasnikov, Nov. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">2. Theoriebildner und Forschungsarchitekten</strong><div class="original-terms"><div><a href="https://guanyangwang.github.io/blog/mathematicians-llm-era.html"><em>theory builders</em></a></div><div><a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>research architect</em></a></div><div><a href="https://arxiv.org/html/2609.15289v1"><em>artisanal mathematician</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">2. Theoriebildner und Forschungsarchitekten</strong><div class="role-meta"><div><a href="https://guanyangwang.github.io/blog/mathematicians-llm-era.html"><em>theory builders</em></a> (Wang, Aug. 2026)</div><div><a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>research architect</em></a> (Bunina &amp; Miasnikov, Nov. 2026)</div><div><a href="https://arxiv.org/html/2609.15289v1"><em>artisanal mathematician</em></a> (Levine, Sept. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Selbst neue Begriffe, Definitionen und Theorien entwickeln</li>
@@ -67,40 +63,36 @@ article header, article .article-back { text-align: center; }
         <li>Mathematik auch weiterhin als menschliches Handwerk verstehen</li>
         </ul>
       </td>
-      <td class="citations"><div>Wang, Aug. 2026</div><div>Bunina &amp; Miasnikov, Nov. 2026</div><div>Levine, Sept. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">3. Brückenbauer</strong><div class="original-terms"><div><a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>connector</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">3. Brückenbauer</strong><div class="role-meta"><div><a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>connector</em></a> (Bunina &amp; Miasnikov, Nov. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Gemeinsame Strukturen in scheinbar unabhängigen Gebieten erkennen</li>
         <li>Ideen und Methoden zwischen verschiedenen Wissenschaften übertragen</li>
         </ul>
       </td>
-      <td class="citations"><div>Bunina &amp; Miasnikov, Nov. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">4. Bergmänner</strong><div class="original-terms"><div><a href="https://proofsandprompts.com/2026/11/12/on-ai-and-progress-in-mathematics-dreaming-a-mathematical-universal-machine/"><em>miner</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">4. Bergmänner</strong><div class="role-meta"><div><a href="https://proofsandprompts.com/2026/11/12/on-ai-and-progress-in-mathematics-dreaming-a-mathematical-universal-machine/"><em>miner</em></a> (Runge, Nov. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Gezielt nach Ideen außerhalb des gegenwärtigen Horizonts der KI suchen</li>
         <li>Mit diesen Entdeckungen wiederum den Horizont der KI erweitern</li>
         </ul>
       </td>
-      <td class="citations"><div>Runge, Nov. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">5. Experimentalisten</strong><div class="original-terms"><div><a href="https://arxiv.org/abs/2611.31523"><em>experimentalists</em></a></div><div><a href="https://proofsandprompts.com/2026/11/18/mathematics-from-deductive-science-to-actually-an-experimental-science/"><em>mathematical experimentation</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">5. Experimentalisten</strong><div class="role-meta"><div><a href="https://arxiv.org/abs/2611.31523"><em>experimentalists</em></a> (Hadari &amp; Koberda, Nov. 2026)</div><div><a href="https://proofsandprompts.com/2026/11/18/mathematics-from-deductive-science-to-actually-an-experimental-science/"><em>mathematical experimentation</em></a> (Veríssimo, Nov. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Mit mathematischen Gegenständen experimentieren, Phänomene beobachten, Vermutungen entwickeln</li>
         <li>Das eigentliche Beweisen weitgehend der KI überlassen</li>
         </ul>
       </td>
-      <td class="citations"><div>Hadari &amp; Koberda, Nov. 2026</div><div>Veríssimo, Nov. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">6. Forscher an Problemfamilien und Beweisvarianten</strong><div class="original-terms"><div><a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf#page=13"><em>population surveys</em></a>, <a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf#page=28"><em>neighborhood of a theorem</em></a>, <a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf#page=28"><em>ablation studies</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">6. Forscher an Problemfamilien und Beweisvarianten</strong><div class="role-meta"><div><a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf#page=13"><em>population surveys</em></a>, <a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf#page=28"><em>neighborhood of a theorem</em></a>, <a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf#page=28"><em>ablation studies</em></a> (Tao, Okt. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Eine Methode auf tausende Probleme anwenden und schauen, wo sie funktioniert und warum</li>
@@ -108,10 +100,9 @@ article header, article .article-back { text-align: center; }
         <li>Welche Hilfsmittel braucht man für einen Beweis wirklich? Geht es auch elementarer?</li>
         </ul>
       </td>
-      <td class="citations"><div>Tao, Okt. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">7. KI-Entwickler</strong><div class="original-terms"><div><a href="https://arxiv.org/html/2603.03684v1"><em>AI developers</em></a></div><div><a href="https://proofsandprompts.com/2026/11/12/on-ai-and-progress-in-mathematics-dreaming-a-mathematical-universal-machine/"><em>designing the Machine itself</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">7. KI-Entwickler</strong><div class="role-meta"><div><a href="https://arxiv.org/html/2603.03684v1"><em>AI developers</em></a> (Avigad, März 2026)</div><div><a href="https://proofsandprompts.com/2026/11/12/on-ai-and-progress-in-mathematics-dreaming-a-mathematical-universal-machine/"><em>designing the Machine itself</em></a> (Runge, Nov. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>KI-Systeme entwickeln und verbessern, die autonom mathematische Forschung betreiben</li>
@@ -119,120 +110,108 @@ article header, article .article-back { text-align: center; }
         <li>Zum Beispiel <a href="https://math.berkeley.edu/~fengt/">Tony Feng</a>, <a href="https://zawagner22.github.io/">Adam Zsolt Wagner</a>, <a href="https://physicstoday.aip.org/news/q-a-ken-ono-feared-ai-now-he-trains-it">Ken Ono</a> und <a href="https://axiommath.ai/research/primes-almost-surely-partially-regular/">Carina Hong</a></li>
         </ul>
       </td>
-      <td class="citations"><div>Avigad, März 2026</div><div>Runge, Nov. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">8. Werkzeugbauer</strong><div class="original-terms"><div><a href="https://arxiv.org/html/2605.13171v1"><em>tool builders</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">8. Werkzeugbauer</strong><div class="role-meta"><div><a href="https://arxiv.org/html/2605.13171v1"><em>tool builders</em></a> (Firsching et al., Mai 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Beweisassistenten, Forschungssoftware und mathematische Datenbanken entwickeln</li>
         <li>Gemeinsame Infrastruktur aufbauen und pflegen (Lean, Mathlib etc.)</li>
         </ul>
       </td>
-      <td class="citations"><div>Firsching et al., Mai 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">9. Prüfer von Anwendungen</strong><div class="original-terms"><div><a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf#page=29"><em>analyze the failure modes</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">9. Prüfer von Anwendungen</strong><div class="role-meta"><div><a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf#page=29"><em>analyze the failure modes</em></a> (Tao, Okt. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Der Satz ist bewiesen. Aber sind seine Voraussetzungen in dem Fall, auf den wir ihn anwenden wollen, überhaupt erfüllt?</li>
         <li>Was kann bei der Anwendung schiefgehen und mit welchen Folgen?</li>
         </ul>
       </td>
-      <td class="citations"><div>Tao, Okt. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">10. Kritiker</strong><div class="original-terms"><div><a href="https://sites.math.washington.edu/~burdzy/math_ai_rad.php"><em>critics</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">10. Kritiker</strong><div class="role-meta"><div><a href="https://sites.math.washington.edu/~burdzy/math_ai_rad.php"><em>critics</em></a> (Burdzy, Sept. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Originalität, Schönheit und Bedeutung maschineller Resultate beurteilen</li>
         <li>Was ist an einem Ergebnis eigentlich neu? Was lernen wir daraus?</li>
         </ul>
       </td>
-      <td class="citations"><div>Burdzy, Sept. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">11. Bürgen</strong><div class="original-terms"><div><a href="https://proofsandprompts.com/2026/11/19/who-answers-for-a-proof-what-the-person-who-presents-it-commits-to-even-once-it-is-verified/"><em>answer for a result</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">11. Bürgen</strong><div class="role-meta"><div><a href="https://proofsandprompts.com/2026/11/19/who-answers-for-a-proof-what-the-person-who-presents-it-commits-to-even-once-it-is-verified/"><em>answer for a result</em></a> (Fernández Tamames, Nov. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Mit dem eigenen Namen für KI-generierte Ergebnisse einstehen</li>
         <li>Einwände beantworten, Fehler korrigieren, wissenschaftliche Verantwortung übernehmen</li>
         </ul>
       </td>
-      <td class="citations"><div>Fernández Tamames, Nov. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">12. Kartographen</strong><div class="original-terms"><div><a href="https://proofsandprompts.com/2026/11/18/why-the-future-of-mathematics-belongs-to-human-judgment/"><em>cartographer of significance</em></a></div><div><a href="https://valuevar.wordpress.com/2026/10/01/mathematics-and-the-ai-crisis/"><em>curators</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">12. Kartographen</strong><div class="role-meta"><div><a href="https://proofsandprompts.com/2026/11/18/why-the-future-of-mathematics-belongs-to-human-judgment/"><em>cartographer of significance</em></a> (Anonym, Nov. 2026)</div><div><a href="https://valuevar.wordpress.com/2026/10/01/mathematics-and-the-ai-crisis/"><em>curators</em></a> (Helfgott, Okt. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Gemeinsam mit KI die mathematische Wissenslandschaft erkunden, strukturieren und verwalten</li>
         <li>Zusammenhänge und bisher unerforschte Gebiete sichtbar machen</li>
         </ul>
       </td>
-      <td class="citations"><div>Anonym, Nov. 2026</div><div>Helfgott, Okt. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">13. Archivare</strong><div class="original-terms"><div><a href="https://proofsandprompts.com/2026/12/04/why-i-started-openmath-making-unfinished-mathematics-public/"><em>unfinished mathematical research</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">13. Archivare</strong><div class="role-meta"><div><a href="https://proofsandprompts.com/2026/12/04/why-i-started-openmath-making-unfinished-mathematics-public/"><em>unfinished mathematical research</em></a> (Dong, Dez. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Auch gescheiterte Lösungsversuche, Teilbeweise und aufgegebene Forschungsrichtungen dokumentieren</li>
         <li>Unfertige Mathematik für die spätere Weiterarbeit zugänglich machen</li>
         </ul>
       </td>
-      <td class="citations"><div>Dong, Dez. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">14. Restauratoren</strong><div class="original-terms"><div><a href="https://proofsandprompts.com/2026/10/21/mathematics-of-the-future/"><em>big cleanup</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">14. Restauratoren</strong><div class="role-meta"><div><a href="https://proofsandprompts.com/2026/10/21/mathematics-of-the-future/"><em>big cleanup</em></a> (Etingof &amp; Gerovitch, Okt. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Mithilfe von KI die gesamte bisherige mathematische Literatur aufarbeiten</li>
         <li>Alte Beweislücken schließen, Fehler korrigieren, Unklarheiten beseitigen</li>
         </ul>
       </td>
-      <td class="citations"><div>Etingof &amp; Gerovitch, Okt. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">15. Priester</strong><div class="original-terms"><div><a href="https://logangraves.com/priest-monk-mathematician"><em>the priest</em></a></div><div><a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>the explainer</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">15. Priester</strong><div class="role-meta"><div><a href="https://logangraves.com/priest-monk-mathematician"><em>the priest</em></a> (Graves, Sept. 2026)</div><div><a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>the explainer</em></a> (Bunina &amp; Miasnikov, Nov. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Maschinell erzeugte Erkenntnisse interpretieren und in menschlich verständliche Begriffe übersetzen</li>
         <li>Intuitionen und Anschauungen für die von der KI entdeckte Mathematik entwickeln</li>
         </ul>
       </td>
-      <td class="citations"><div>Graves, Sept. 2026</div><div>Bunina &amp; Miasnikov, Nov. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">16. Mentoren</strong><div class="original-terms"><div><a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>mentor and culture-builder</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">16. Mentoren</strong><div class="role-meta"><div><a href="https://maidenhead.solutions/blog/optimistic-mathematicians/"><em>mentor and culture-builder</em></a> (Bunina &amp; Miasnikov, Nov. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Mathematische Intuition, Kreativität und Urteilskraft vermitteln</li>
         <li>Die menschliche mathematische Forschungskultur an die nächste Generation weitergeben</li>
         </ul>
       </td>
-      <td class="citations"><div>Bunina &amp; Miasnikov, Nov. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">17. Examinatoren</strong><div class="original-terms"><div><a href="https://proofsandprompts.com/2026/11/01/a-new-system-of-accreditation/"><em>examiner</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">17. Examinatoren</strong><div class="role-meta"><div><a href="https://proofsandprompts.com/2026/11/01/a-new-system-of-accreditation/"><em>examiner</em></a> (Ng, Nov. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Mathematiker ihre eigenen Forschungsarbeiten öffentlich verteidigen lassen</li>
         <li>Individuelle mathematische Kompetenz und tatsächliches Verständnis beurteilen</li>
         </ul>
       </td>
-      <td class="citations"><div>Ng, Nov. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">18. Bürgerforscher</strong><div class="original-terms"><div><a href="https://newsroom.ucla.edu/magazine/terence-tao-math-artificial-intelligence-alpha-research"><em>citizen science</em></a></div><div><a href="https://proofsandprompts.com/2026/11/06/its-a-great-time-to-be-an-amateur-mathematician/"><em>amateur mathematician</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">18. Bürgerforscher</strong><div class="role-meta"><div><a href="https://newsroom.ucla.edu/magazine/terence-tao-math-artificial-intelligence-alpha-research"><em>citizen science</em></a> (Wolpert im Gespräch mit Tao, Okt. 2026)</div><div><a href="https://proofsandprompts.com/2026/11/06/its-a-great-time-to-be-an-amateur-mathematician/"><em>amateur mathematician</em></a> (Gargava, Nov. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Demokratisierung mathematischer Forschung durch allgemein verfügbare KI</li>
         <li>Zusammenarbeit professioneller Mathematiker mit ambitionierten Amateuren</li>
         </ul>
       </td>
-      <td class="citations"><div>Wolpert im Gespräch mit Tao, Okt. 2026</div><div>Gargava, Nov. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">19. Zentauren bzw. Cyborgs</strong><div class="original-terms"><div><a href="https://proofsandprompts.com/2026/08/25/the-reverse-centaur-problem-llms-and-the-choices-ahead/"><em>centaurs</em></a></div><div><a href="https://logangraves.com/priest-monk-mathematician"><em>cyborg mathematician</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">19. Zentauren bzw. Cyborgs</strong><div class="role-meta"><div><a href="https://proofsandprompts.com/2026/08/25/the-reverse-centaur-problem-llms-and-the-choices-ahead/"><em>centaurs</em></a> (Wildon, Aug. 2026)</div><div><a href="https://logangraves.com/priest-monk-mathematician"><em>cyborg mathematician</em></a> (Graves, Sept. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Mensch und KI betreiben gemeinsam mathematische Forschung (Beispiel <a href="https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/">Levent Alpöge</a>)</li>
@@ -240,10 +219,9 @@ article header, article .article-back { text-align: center; }
         <li>Möglicherweise nur eine Übergangsphase</li>
         </ul>
       </td>
-      <td class="citations"><div>Wildon, Aug. 2026</div><div>Graves, Sept. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">20. Umgekehrte Zentauren</strong><div class="original-terms"><div><a href="https://proofsandprompts.com/2026/08/25/the-reverse-centaur-problem-llms-and-the-choices-ahead/"><em>reverse centaurs</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">20. Umgekehrte Zentauren</strong><div class="role-meta"><div><a href="https://proofsandprompts.com/2026/08/25/the-reverse-centaur-problem-llms-and-the-choices-ahead/"><em>reverse centaurs</em></a> (Wildon, Aug. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Mathematiker als Hilfskräfte autonomer Forschungssysteme</li>
@@ -251,47 +229,42 @@ article header, article .article-back { text-align: center; }
         <li>Eher dystopisches Szenario, Verlust wissenschaftlicher Autonomie</li>
         </ul>
       </td>
-      <td class="citations"><div>Wildon, Aug. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">21. Gemeinwohlorientierte Mathematiker</strong><div class="original-terms"><div><a href="https://arxiv.org/html/2609.15289v1"><em>civic mathematician</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">21. Gemeinwohlorientierte Mathematiker</strong><div class="role-meta"><div><a href="https://arxiv.org/html/2609.15289v1"><em>civic mathematician</em></a> (Levine, Sept. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Forschungsprobleme gezielt nach ihrem gesellschaftlichen Nutzen auswählen</li>
         <li>Insbesondere mathematische Forschung zur Sicherheit und Kontrollierbarkeit von KI</li>
         </ul>
       </td>
-      <td class="citations"><div>Levine, Sept. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">22. Intellektuelle Reserve</strong><div class="original-terms"><div><a href="https://terrytao.wordpress.com/2026/09/24/were-gonna-need-a-lot-more-mathematicians/"><em>deployable intellectual reserve</em></a></div><div><a href="https://proofsandprompts.com/2026/10/21/mathematics-of-the-future/"><em>fire departments</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">22. Intellektuelle Reserve</strong><div class="role-meta"><div><a href="https://terrytao.wordpress.com/2026/09/24/were-gonna-need-a-lot-more-mathematicians/"><em>deployable intellectual reserve</em></a> (Sahai, Sept. 2026)</div><div><a href="https://proofsandprompts.com/2026/10/21/mathematics-of-the-future/"><em>fire departments</em></a> (Etingof &amp; Gerovitch, Okt. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Menschliche mathematische Expertise langfristig aufrechterhalten, auch wenn sie gerade nicht gebraucht wird</li>
         <li>Bei Krisen oder folgenreichen, bislang unverstandenen KI-Entdeckungen kurzfristig mobilisieren</li>
         </ul>
       </td>
-      <td class="citations"><div>Sahai, Sept. 2026</div><div>Etingof &amp; Gerovitch, Okt. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">23. Denksportler</strong><div class="original-terms"><div><a href="https://www.siam.org/publications/siam-news/articles/ai-threats-and-opportunities-in-pure-and-applied-mathematics/"><em>intellectual sports</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">23. Denksportler</strong><div class="role-meta"><div><a href="https://www.siam.org/publications/siam-news/articles/ai-threats-and-opportunities-in-pure-and-applied-mathematics/"><em>intellectual sports</em></a> (Toledo, Nov. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Mathematik als intellektueller Wettkampfsport unter selbst auferlegten Beschränkungen</li>
         <li>Menschlicher Leistungsvergleich trotz maschineller Überlegenheit, ähnlich wie heute beim Schach</li>
         </ul>
       </td>
-      <td class="citations"><div>Toledo, Nov. 2026</div></td>
     </tr>
     <tr>
-      <th scope="row"><strong class="role-name">24. Mönche</strong><div class="original-terms"><div><a href="https://logangraves.com/priest-monk-mathematician"><em>the monk</em></a></div></div></th>
+      <th scope="row"><strong class="role-name">24. Mönche</strong><div class="role-meta"><div><a href="https://logangraves.com/priest-monk-mathematician"><em>the monk</em></a> (Graves, Sept. 2026)</div></div></th>
       <td class="activities">
         <ul>
         <li>Kontemplative Betrachtung mathematischer Schönheit um ihrer selbst willen</li>
         <li>Geistige Vertiefung und gemeinschaftliche Erfahrung mathematischer Wahrheit</li>
         </ul>
       </td>
-      <td class="citations"><div>Graves, Sept. 2026</div></td>
     </tr>
   </tbody>
 </table>
