@@ -7,8 +7,15 @@
 <link rel="stylesheet" href="style.css?v=20261025b">
 <style>
 .article-date, figcaption { font-size: .9em; }
-blockquote { margin: 1.6em auto; max-width: 36em; text-align: left; }
-figure { margin: 1.6em auto; max-width: 40em; }
+blockquote, figure { max-width: 35em; margin: 2em auto; }
+blockquote { line-height: 1.55; text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+blockquote p { margin: 0; text-wrap: pretty; }
+blockquote p + p { margin-top: 1.05em; }
+figcaption { line-height: 1.45; text-wrap: balance; }
+@media (max-width: 600px) {
+  blockquote, figure { margin: 1.5em auto; }
+  blockquote { text-align: left; }
+}
 figure img { display: block; width: 100%; height: auto; margin-bottom: .8em; }
 </style>
 </head>
@@ -28,9 +35,9 @@ figure img { display: block; width: 100%; height: auto; margin-bottom: .8em; }
 
 <blockquote cite="https://doi.org/10.1098/rsta.2018.0040">
 <p>„Als 24stes Problem in meinem Pariser Vortrag wollte ich die Frage stellen: Kriterien für die Einfachheit bez. Beweis der grössten Einfachheit von gewissen Beweisen führen. Ueberhaupt eine Theorie der Beweismethoden in der Mathematik entwickeln. Es kann doch bei gegebenen Voraussetzungen nur einen einfachsten Beweis geben.</p>
-<p>Ueberhaupt, wenn man für einen Satz 2 Beweise hat, so muss man nicht eher ruhen, als bis man sie beide aufeinander zurückgeführt hat oder genau erkannt hat, welche verschiedenen Voraussetzungen (und Hilfsmittel) bei den Beweisen benutzt werden: Wenn man 2 Wege hat, so muss man nicht bloss diese Wege gehen oder neue suchen, sondern dann das ganze zwischen den beiden Wegen liegende Gebiet erforschen.</p>
+<p>Ueberhaupt, wenn man für einen Satz 2&nbsp;Beweise hat, so muss man nicht eher ruhen, als bis man sie beide aufeinander zurückgeführt hat oder genau erkannt hat, welche verschiedenen Voraussetzungen (und Hilfsmittel) bei den Beweisen benutzt werden: Wenn man 2&nbsp;Wege hat, so muss man nicht bloss diese Wege gehen oder neue suchen, sondern dann das ganze zwischen den beiden Wegen liegende Gebiet erforschen.</p>
 <p>Ansätze, die Einfachheit der Beweise zu beurteilen, bieten meine Untersuchungen über Syzygien und Syzygien zwischen Syzygien. Die Benutzung oder Kenntnisse einer Syzygie vereinfacht den Beweis, dass eine gewisse Identität richtig ist, erheblich.</p>
-<p>Da jeder Process des Addierens Anwendung des commutativen Gesetzes der Addition ist—dies immer geometrischen Sätzen oder logischen Schlüssen entspricht, so kann man diese zählen und z. B. beim Beweis bestimmter Sätze in der Elementargeometrie (Pythagoras oder über merkwürdige Punkte im Dreieck) sehr wohl entscheiden, welches der einfachste Beweis ist.“</p>
+<p>Da jeder Process des Addierens Anwendung des commutativen Gesetzes der Addition ist&thinsp;—&thinsp;dies immer geometrischen Sätzen oder logischen Schlüssen entspricht, so kann man diese zählen und z.&#8239;B. beim Beweis bestimmter Sätze in der Elementargeometrie (Pythagoras oder über merkwürdige Punkte im Dreieck) sehr wohl entscheiden, welches der einfachste Beweis ist.“</p>
 </blockquote>
 <figure>
 <a href="hilberts-24-problem.png"><img src="hilberts-24-problem.png" width="1024" height="1257" alt="Seiten 25 und 26 aus David Hilberts drittem Notizbuch. Die Passage über zwei Beweise desselben Satzes steht in der Mitte."></a>
